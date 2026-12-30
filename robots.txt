@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://anseong.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:fac4d4ba4a390ba6a92488fb4cc27d3ff47b03315f0c072f6214caee6c5ee9e2:rLrYyw4MxGhimmzPahYVGQ==
